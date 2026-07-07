@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-box" class="login-container">
+        <h2>Login</h2>
+        <p id="login-error" style="color: red; font-weight: bold; display: none;"></p>
+        
+        <input type="email" id="email" placeholder="Enter Email">
+        <br><br>
+        <input type="password" id="password" placeholder="Enter Password">
+        <br><br>
+        <button onclick="Login()">Login</button>
+    </div>
+
+    <div id="Dashboard" style="display: none;">
+        
+        <h1>Project & Task Management System</h1>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Total Tasks</h3>
+                <p id="total">0</p>
+            </div>
+            <div class="card">
+                <h3>Completed</h3>
+                <p id="completed">0</p>
+            </div>
+            <div class="card">
+                <h3>Pending</h3>
+                <p id="pending">0</p>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="form-section">
+            <h2>Add New Task</h2>
+            <p id="error-text" style="color: red; font-weight: bold; display: none;"></p>
+
+            <label>Task Title:</label>
+            <input type="text" id="title" placeholder="Task Title">
+
+            <label>Assigned Employee:</label>
+            <input type="text" id="employee" placeholder="Employee Name">
+
+            <label>Priority:</label>
+            <select id="priority">
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+
+            <label>Start Date:</label>
+            <input type="date" id="startDate">
+
+            <label>Due Date:</label>
+            <input type="date" id="dueDate">
+
+            <label>Status:</label>
+            <select id="status">
+                <option value="Pending">Pending</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Completed">Completed</option>
+            </select>
+            <br><br>
+
+            <button onclick="addTask()">Add Task</button>
+        </div>
+
+        <hr>
+
+        <h2>Task List</h2>
+        <div id="tasklist"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
